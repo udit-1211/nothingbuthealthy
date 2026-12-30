@@ -203,7 +203,6 @@ export default function MenuPage() {
               alt="Fresh acai fruit bowl from Nothing But Healthy Ahmedabad"
               width={128}
               height={128}
-              unoptimized
               className="object-cover rounded-2xl rotate-6"
             />
           </div>

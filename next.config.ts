@@ -17,7 +17,8 @@ const nextConfig: NextConfig = {
   basePath: basePath || undefined,
   assetPrefix: basePath ? `${basePath}/` : undefined,
   images: {
-    unoptimized: true,
+    loader: "custom",
+    loaderFile: "./src/utils/imageLoader.ts",
     remotePatterns: [
       {
         protocol: "https",

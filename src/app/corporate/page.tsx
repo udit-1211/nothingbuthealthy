@@ -294,7 +294,6 @@ export default function CorporatePage() {
                 src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1200&h=1200&fit=crop&auto=format&q=80"
                 alt="Bulk corporate fruit bowls — banana, papaya, pomegranate, watermelon and chia seeds — delivered to Ahmedabad offices and events by Nothing But Healthy"
                 fill
-                unoptimized
                 className="object-cover"
                 priority
               />
@@ -557,7 +556,6 @@ export default function CorporatePage() {
                   alt="Bulk healthy fruit bowls and cold-pressed juices delivered to Ahmedabad offices, gyms and events by Nothing But Healthy"
                   width={280}
                   height={280}
-                  unoptimized
                   className="w-full md:w-64 h-64 object-cover rounded-2xl grayscale brightness-110"
                 />
               </div>

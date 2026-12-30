@@ -305,7 +305,6 @@ export default function ContactPage() {
                 alt="Fresh fruit bowl with banana, papaya, pomegranate — Nothing But Healthy Ahmedabad customer support"
                 width={600}
                 height={700}
-                unoptimized
                 className="relative rounded-[2rem] object-cover w-full aspect-[5/6]"
               />
             </div>

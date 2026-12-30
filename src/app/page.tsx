@@ -249,7 +249,7 @@ export default function HomePage() {
               src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=1200&h=1400&fit=crop&auto=format&q=80"
               alt="Fresh acai fruit bowl with strawberries, blueberries, kiwi, banana and chia seeds — Nothing But Healthy daily fruit subscription delivered in Ahmedabad"
               fill
-              unoptimized
+              sizes="(min-width: 768px) 50vw, calc(100vw - 48px)"
               className="object-cover rounded-[2rem] shadow-2xl"
               priority
             />
@@ -452,7 +452,6 @@ export default function HomePage() {
                 alt="Fresh seasonal fruits including dragon fruit, citrus and tropical produce sourced from Gujarat farms by Nothing But Healthy Ahmedabad"
                 width={256}
                 height={256}
-                unoptimized
                 className="w-full md:w-64 h-64 object-cover rounded-xl"
               />
             </div>

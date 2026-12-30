@@ -294,7 +294,6 @@ export default function PlansPage() {
               src="https://images.unsplash.com/photo-1530439499745-676032f789c1?w=1200&h=1400&fit=crop&auto=format&q=80"
               alt="Pure fruit smoothie bowl with banana, strawberry, raspberry and chia seeds — Nothing But Healthy fruit subscription plans delivered in Ahmedabad"
               fill
-              unoptimized
               className="object-cover rounded-[2rem] shadow-2xl"
               priority
             />
