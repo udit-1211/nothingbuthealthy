@@ -1,5 +1,7 @@
 "use client";
 
+// The icon font is a subset (see `scripts/subset-icon-font.mjs`). After using a
+// new `icon` name, run `npm run icons:subset` or it renders as plain text.
 interface MaterialIconProps {
   icon: string;
   filled?: boolean;

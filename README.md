@@ -20,6 +20,18 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Icons
+
+`<MaterialIcon>` uses a self-hosted subset of Material Symbols Outlined
+(`src/fonts/material-symbols-outlined.woff2`) that only contains the icons the
+site uses. After adding a new icon name, regenerate the subset:
+
+```bash
+npm run icons:subset
+```
+
+Otherwise the new icon renders as its plain-text name.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
