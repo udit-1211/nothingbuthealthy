@@ -27,7 +27,8 @@ export default function Navbar() {
             </button>
             <Link href="/" className="flex items-center gap-3 group" aria-label="Nothing But Healthy – Home">
               <Image
-                src={asset("/logo.png")}
+                src={asset("/logo-192.webp")}
+                unoptimized
                 alt="Nothing But Healthy logo"
                 width={56}
                 height={56}
@@ -76,7 +77,8 @@ export default function Navbar() {
                 aria-label="Nothing But Healthy – Home"
               >
                 <Image
-                  src={asset("/logo.png")}
+                  src={asset("/logo-192.webp")}
+                  unoptimized
                   alt="Nothing But Healthy logo"
                   width={48}
                   height={48}

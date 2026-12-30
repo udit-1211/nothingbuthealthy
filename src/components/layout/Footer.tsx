@@ -17,7 +17,8 @@ export default function Footer() {
         <div className="md:col-span-4 space-y-4">
           <Link href="/" className="inline-flex items-center gap-3" aria-label="Nothing But Healthy – Home">
             <Image
-              src={asset("/logo.png")}
+              src={asset("/logo-192.webp")}
+              unoptimized
               alt="Nothing But Healthy logo"
               width={64}
               height={64}
