@@ -9,8 +9,8 @@ export const SITE_URL =
 export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 // Prefix a public-folder asset (e.g. `/logo.png`) with the active basePath.
-// Required for `<Image>` with `images.unoptimized: true`, which does not
-// auto-prefix basePath onto local image URLs during static export.
+// Required for local `<Image>` srcs, which are rendered `unoptimized` and
+// do not get basePath auto-prefixed during static export.
 export function asset(path: string): string {
   if (!path.startsWith("/")) return `${BASE_PATH}/${path}`;
   return `${BASE_PATH}${path}`;

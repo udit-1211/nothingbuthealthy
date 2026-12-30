@@ -109,7 +109,6 @@ export default function NotFound() {
             src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=900&h=900&fit=crop&auto=format&q=80"
             alt="Fresh fruit bowl with strawberries, blueberries and chia seeds — Nothing But Healthy Ahmedabad"
             fill
-            unoptimized
             className="object-cover rounded-[2rem] shadow-2xl"
           />
         </div>

@@ -206,7 +206,6 @@ export default function AboutPage() {
                 src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?w=900&h=1100&fit=crop&auto=format&q=80"
                 alt="Hand-picked Valsad alphonso mangoes — sourced for Nothing But Healthy fruit bowls in Ahmedabad"
                 fill
-                unoptimized
                 className="object-cover"
                 priority
               />
@@ -231,7 +230,6 @@ export default function AboutPage() {
               src="https://images.unsplash.com/photo-1746783840949-8bc54f8220d1?w=900&h=900&fit=crop&auto=format&q=80"
               alt="Colourful fresh fruit platter with watermelon, papaya, kiwi and seasonal fruits — the simple breakfast that started Nothing But Healthy in Ahmedabad"
               fill
-              unoptimized
               className="object-cover"
             />
           </div>
@@ -393,7 +391,6 @@ export default function AboutPage() {
                 alt="Cold-pressed green juice with fresh ginger and lemon"
                 width={600}
                 height={200}
-                unoptimized
                 className="w-full h-40 object-cover rounded-xl mt-6"
               />
             </div>
@@ -416,7 +413,6 @@ export default function AboutPage() {
                 alt="Freshly cut acai berry bowl prepared in Ahmedabad kitchen"
                 width={400}
                 height={400}
-                unoptimized
                 className="w-full aspect-square object-cover rounded-xl mt-6"
               />
             </div>
@@ -451,7 +447,6 @@ export default function AboutPage() {
                 alt="Hand-picked alphonso mangoes from a Valsad orchard — traceable Gujarat sourcing for Nothing But Healthy fruit bowls"
                 width={160}
                 height={160}
-                unoptimized
                 className="w-40 h-40 rounded-full object-cover border-4 border-outline-variant shrink-0"
               />
               <div>

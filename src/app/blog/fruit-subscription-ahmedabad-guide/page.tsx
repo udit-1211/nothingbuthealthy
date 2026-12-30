@@ -185,7 +185,6 @@ export default function ArticlePage() {
             src={post.heroImage}
             alt={post.heroAlt}
             fill
-            unoptimized
             priority
             className="object-cover"
           />

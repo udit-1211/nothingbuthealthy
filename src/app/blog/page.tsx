@@ -105,7 +105,6 @@ export default function BlogIndexPage() {
                   src={post.heroImage}
                   alt={post.heroAlt}
                   fill
-                  unoptimized
                   className="object-cover transition-transform duration-500 group-hover:scale-110"
                 />
               </div>
